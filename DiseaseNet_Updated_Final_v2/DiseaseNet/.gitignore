@@ -1,9 +1,0 @@
-.venv/
-__pycache__/
-*.py[cod]
-.streamlit/
-models/*.joblib
-results/*.csv
-results/*.json
-data/*
-!data/.gitkeep
