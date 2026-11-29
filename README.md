@@ -33,7 +33,7 @@ Trained pipelines are saved in `models/`. Leaderboards and held-out metrics are 
 ```bash
 streamlit run app.py
 ```
-Open the local URL printed in the terminal (usually http://localhost:8501).
+Live Deployed https://praveenhcr2-dis-diseasenet-updated-final-v2diseasenetapp-evftpp.streamlit.app/
 
 ## Dataset details
 - Heart Disease: UCI dataset ID 45. The original target values 0–4 are converted to binary: 0 = no disease; 1–4 = disease present. Rows with missing targets are removed; feature missing values are imputed inside the training pipeline.
