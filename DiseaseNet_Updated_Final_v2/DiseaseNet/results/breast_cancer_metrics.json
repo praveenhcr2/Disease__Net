@@ -1,0 +1,87 @@
+{
+  "dataset": "Breast Cancer",
+  "selected_algorithm": "XGBoost",
+  "selection_rule": "Highest mean 5-fold CV recall; tie-break by CV F1",
+  "leaderboard": [
+    {
+      "algorithm": "XGBoost",
+      "cv_recall": 0.9529411764705882,
+      "cv_f1": 0.9614376279139419,
+      "cv_roc_auc": 0.9929824561403509
+    },
+    {
+      "algorithm": "SVM",
+      "cv_recall": 0.9529411764705882,
+      "cv_f1": 0.9582785841609371,
+      "cv_roc_auc": 0.9948400412796697
+    },
+    {
+      "algorithm": "Random Forest",
+      "cv_recall": 0.9529411764705882,
+      "cv_f1": 0.9500300107064239,
+      "cv_roc_auc": 0.9896284829721363
+    }
+  ],
+  "held_out_test_metrics": {
+    "roc_curve": {
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.20833333333333334,
+        0.20833333333333334,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.023809523809523808,
+        0.9761904761904762,
+        0.9761904761904762,
+        1.0,
+        1.0
+      ]
+    },
+    "accuracy": 0.9649122807017544,
+    "precision": 1.0,
+    "recall": 0.9047619047619048,
+    "f1": 0.95,
+    "roc_auc": 0.9950396825396826,
+    "confusion_matrix": [
+      [
+        72,
+        0
+      ],
+      [
+        4,
+        38
+      ]
+    ],
+    "classification_report": {
+      "Benign": {
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1-score": 0.972972972972973,
+        "support": 72.0
+      },
+      "Malignant": {
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.95,
+        "support": 42.0
+      },
+      "accuracy": 0.9649122807017544,
+      "macro avg": {
+        "precision": 0.9736842105263157,
+        "recall": 0.9523809523809523,
+        "f1-score": 0.9614864864864865,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.966759002770083,
+        "recall": 0.9649122807017544,
+        "f1-score": 0.9645092460881936,
+        "support": 114.0
+      }
+    }
+  }
+}
